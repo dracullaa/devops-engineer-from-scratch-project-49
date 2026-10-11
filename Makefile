@@ -20,4 +20,5 @@ package-reinstall:
 lint:
     uv run ruff check brain_games
 
-
+brain-calc:
+	uv run brain-calc

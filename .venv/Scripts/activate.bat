@@ -28,7 +28,7 @@
 
 @for %%i in ("C:\Projects\hexlet-brain-games\.venv") do @set "VIRTUAL_ENV=%%~fi"
 
-@set "VIRTUAL_ENV_PROMPT=hexlet-brain-games"
+@set "VIRTUAL_ENV_PROMPT=hexlet-code"
 @if NOT DEFINED VIRTUAL_ENV_PROMPT (
     @for %%d in ("%VIRTUAL_ENV%") do @set "VIRTUAL_ENV_PROMPT=%%~nxd"
 )

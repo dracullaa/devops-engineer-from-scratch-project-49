@@ -98,8 +98,8 @@ _OLD_VIRTUAL_PATH="$PATH"
 PATH="$VIRTUAL_ENV/Scripts:$PATH"
 export PATH
 
-if [ "xhexlet-brain-games" != x ] ; then
-    VIRTUAL_ENV_PROMPT="hexlet-brain-games"
+if [ "xhexlet-code" != x ] ; then
+    VIRTUAL_ENV_PROMPT="hexlet-code"
 else
     VIRTUAL_ENV_PROMPT=$(basename "$VIRTUAL_ENV")
 fi

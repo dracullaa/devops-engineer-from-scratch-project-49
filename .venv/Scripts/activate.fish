@@ -94,8 +94,8 @@ set -gx PATH "$VIRTUAL_ENV"'/Scripts' $PATH
 
 # Prompt override provided?
 # If not, just use the environment name.
-if test -n 'hexlet-brain-games'
-    set -gx VIRTUAL_ENV_PROMPT 'hexlet-brain-games'
+if test -n 'hexlet-code'
+    set -gx VIRTUAL_ENV_PROMPT 'hexlet-code'
 else
     set -gx VIRTUAL_ENV_PROMPT (basename "$VIRTUAL_ENV")
 end

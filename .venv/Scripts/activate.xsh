@@ -36,7 +36,7 @@ class _VirtualEnvActivator:
 
         self.env = __xonsh__.env
         self.embedded_virtual_env = dirname(dirname(realpath(__file__)))
-        self.embedded_virtual_prompt = b"hexlet-brain-games".decode("utf-8")
+        self.embedded_virtual_prompt = b"hexlet-code".decode("utf-8")
         self.embedded_bin_name = "Scripts"
         self.managed_vars = ("PATH", "PYTHONHOME")
 

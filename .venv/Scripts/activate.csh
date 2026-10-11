@@ -38,8 +38,8 @@ setenv PATH "$VIRTUAL_ENV:q/Scripts:$PATH:q"
 
 
 
-if ('hexlet-brain-games' != "") then
-    setenv VIRTUAL_ENV_PROMPT 'hexlet-brain-games'
+if ('hexlet-code' != "") then
+    setenv VIRTUAL_ENV_PROMPT 'hexlet-code'
 else
     setenv VIRTUAL_ENV_PROMPT "$VIRTUAL_ENV:t:q"
 endif

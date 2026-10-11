@@ -58,8 +58,8 @@ deactivate -nondestructive
 $VIRTUAL_ENV = $BASE_DIR
 $env:VIRTUAL_ENV = $VIRTUAL_ENV
 
-if ("hexlet-brain-games" -ne "") {
-    $env:VIRTUAL_ENV_PROMPT = "hexlet-brain-games"
+if ("hexlet-code" -ne "") {
+    $env:VIRTUAL_ENV_PROMPT = "hexlet-code"
 }
 else {
     $env:VIRTUAL_ENV_PROMPT = $( Split-Path $env:VIRTUAL_ENV -Leaf )
