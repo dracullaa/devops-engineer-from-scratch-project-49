@@ -70,3 +70,15 @@ Question: 37 41 45 .. 53 57 61
 Your answer: 48
 '48' is the wrong answer ;(. The correct answer was '49'.
 Let's try again, Max!
+ uv run brain-prime
+Welcome to the Brain Games!
+May I have your name? Brad
+Hello, Brad!
+Answer "yes" if given number is prime. Otherwise answer "no".
+Question: 1
+Your answer: no
+Correct!
+Question: 44
+Your answer: yes
+'yes' is the wrong answer ;(. The correct answer was 'no'.
+Let's try again, Brad!
