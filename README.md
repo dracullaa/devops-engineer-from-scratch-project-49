@@ -55,16 +55,16 @@ make lint
 ## Демонстрация
 
 ### Brain Even
-[![Brain Even](https://asciinema.org/a/YOUR_EVEN_ID.svg)](https://asciinema.org/a/YOUR_EVEN_ID)
+[![Brain Even](https://asciinema.org/a/juTrCCMPP7J06PIn.svg)](https://asciinema.org/a/juTrCCMPP7J06PIn)
 
 ### Brain Calc
-[![Brain Calc](https://asciinema.org/a/YOUR_CALC_ID.svg)](https://asciinema.org/a/YOUR_CALC_ID)
+[![Brain Calc](https://asciinema.org/a/k4UDnJ7nmH2TYMjb.svg)](https://asciinema.org/a/k4UDnJ7nmH2TYMjb)
 
 ### Brain GCD
-[![Brain GCD](https://asciinema.org/a/YOUR_GCD_ID.svg)](https://asciinema.org/a/YOUR_GCD_ID)
+[![Brain GCD](https://asciinema.org/a/HEBhGwEM09pB4e9A.svg)](https://asciinema.org/a/HEBhGwEM09pB4e9A)
 
 ### Brain Progression
-[![Brain Progression](https://asciinema.org/a/YOUR_PROGRESSION_ID.svg)](https://asciinema.org/a/YOUR_PROGRESSION_ID)
+[![Brain Progression](https://asciinema.org/a/DtNtFH6ESmxmPpTI.svg)](https://asciinema.org/a/DtNtFH6ESmxmPpTI)
 
 ### Brain Prime
-[![Brain Prime](https://asciinema.org/a/YOUR_PRIME_ID.svg)](https://asciinema.org/a/YOUR_PRIME_ID)
+[![Brain Prime](https://asciinema.org/a/fcw4bxfWEvENoTps.svg)](https://asciinema.org/a/fcw4bxfWEvENoTps)
