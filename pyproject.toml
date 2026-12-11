@@ -7,17 +7,14 @@ authors = [
     { name = "dracullaa", email = "nastya.popova1543@gmail.com" }
 ]
 requires-python = ">=3.14"
-dependencies = [
-    "prompt>=0.4.1",
-]
 
 [project.scripts]
-brain-games = "brain_games.scripts.games.brain_games:main"
-brain-even = "brain_games.scripts.games.brain_even:main"
-brain-calc = "brain_games.scripts.games.brain_calc:main"
-brain-gcd = "brain_games.scripts.games.brain_gcd:main"
-brain-progression = "brain_games.scripts.games.brain_progression:main"
-brain-prime = "brain_games.scripts.games.brain_prime:main"
+brain-games = "brain_games.scripts.brain_games:main"
+brain-even = "brain_games.scripts.brain_games:even"
+brain-calc = "brain_games.scripts.brain_games:calc"
+brain-gcd = "brain_games.scripts.brain_games:gcd"
+brain-prime = "brain_games.scripts.brain_games:prime"
+brain-progression = "brain_games.scripts.brain_games:progression"
 
 [build-system]
 requires = ["hatchling"]

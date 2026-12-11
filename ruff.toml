@@ -1,7 +1,11 @@
+[tool.ruff]
+# Добавляем эту строку:
+src = ["src"]
+
 line-length = 80
 
 [lint.per-file-ignores]
-  # init modules can contain the local imports, logic, unused imports
+# init modules can contain the local imports, logic, unused imports
 "__init__.py" = ["F401"]
 
 [lint]
